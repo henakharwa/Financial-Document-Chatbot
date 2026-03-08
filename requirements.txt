@@ -1,0 +1,10 @@
+# Financial Document Chatbot - RAG vs PageIndex (Vectorless RAG)
+# Gemini free tier compatible
+
+google-generativeai>=0.8.0
+pymupdf>=1.24.0
+PyPDF2>=3.0.0
+python-dotenv>=1.0.0
+numpy>=1.24.0
+requests>=2.31.0
+streamlit>=1.44.0
